@@ -1,0 +1,1315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Football\\FootBallOne\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\createtraining.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\createtraining.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\calendaritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\calendaritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\scheduleinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\scheduleinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\trainingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\trainingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\evdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\evdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\campviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\campviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\matchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\matchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\matchinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\matchinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\creatematch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\creatematch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\incomesource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\incomesource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\camps2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\camps2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\calendar\\createevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\calendar\\createevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\shared\\_userloyout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\shared\\_userloyout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\shared\\admin_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\shared\\admin_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\cccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\cccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\requestregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\requestregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\reviewrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\reviewrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\registrationmanagementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\registrationmanagementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\rgcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\rgcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\playerregistrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\playerregistrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\playerregistration\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\playerregistration\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\coachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\coachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\securitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\securitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\rg\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\rg\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\step2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\step2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\userdashboard\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\userdashboard\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\step1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\step1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\step3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\step3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\academy\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\academy\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\viewmodel\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\viewmodel\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\coachdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\coachdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coachdashboard\\today.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coachdashboard\\today.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\requestsubmitted.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\requestsubmitted.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\coachattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\coachattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\viewmodel\\playerrequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\viewmodel\\playerrequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\playerattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\playerattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\playerattendance\\attendancesummary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\playerattendance\\attendancesummary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\rejectedrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\rejectedrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coach\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coach\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\playerattendance\\markattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\playerattendance\\markattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\playerattendance\\viewattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\playerattendance\\viewattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\userdashboard\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\userdashboard\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\attendancesummaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\attendancesummaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\controllers\\playerattendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\controllers\\playerattendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\registrationmanagements\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\registrationmanagements\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coach\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coach\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coach\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coach\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coachdashboard\\markattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coachdashboard\\markattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\academy\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\academy\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\models\\academy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\models\\academy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\footballone.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\footballone.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coachdashboard\\stopped.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coachdashboard\\stopped.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|d:\\football\\footballone\\footballone\\views\\coachdashboard\\renew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D2BBC4C-1F5C-4F54-87B7-7788CA191281}|FootBallOne\\FootBallOne.csproj|solutionrelative:footballone\\views\\coachdashboard\\renew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateTraining.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\CreateTraining.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\CreateTraining.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\CreateTraining.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\CreateTraining.cshtml",
+              "ViewState": "AgIAAAgEAAAAAAAAAAAAwCIEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T07:19:36.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScheduleInfo.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\ScheduleInfo.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\ScheduleInfo.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\ScheduleInfo.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\ScheduleInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:17:21.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalendarItem.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\CalendarItem.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\CalendarItem.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\CalendarItem.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\CalendarItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA4wEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T05:32:35.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalendarController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CalendarController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\CalendarController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CalendarController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\CalendarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQCAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:12:03.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Index.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\Index.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Index.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\Index.cshtml",
+              "ViewState": "AgIAANwAAAAAAAAAAAAYwOoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T07:03:15.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "FootBallOne\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:17:35.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainingViewModel.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\TrainingViewModel.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\TrainingViewModel.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\TrainingViewModel.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\TrainingViewModel.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAxwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:17:00.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Training.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\Training.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Training.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\Training.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA+wF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:16:34.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Add.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\Add.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Add.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T14:36:45.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CampViewModel.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\CampViewModel.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\CampViewModel.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\CampViewModel.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\CampViewModel.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAA7wFgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T03:27:05.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EvDetails.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\EvDetails.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\EvDetails.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\EvDetails.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\EvDetails.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T04:38:40.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MatchInfo.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\MatchInfo.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\MatchInfo.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\MatchInfo.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\MatchInfo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T04:23:14.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MatchViewModel.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\MatchViewModel.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\MatchViewModel.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\MatchViewModel.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\MatchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T05:55:48.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Details.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\Details.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Details.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\Details.cshtml",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAAwOcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T15:27:08.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateMatch.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\CreateMatch.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\CreateMatch.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\CreateMatch.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\CreateMatch.cshtml",
+              "ViewState": "AgIAAGUCAAAAAAAAAAAYwJcCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T04:43:27.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Create.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\Create.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\Create.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T15:10:13.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\Event.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Event.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\Event.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAywJwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T05:45:40.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IncomeSource.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\IncomeSource.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\IncomeSource.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\IncomeSource.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\IncomeSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T04:48:30.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Camps2.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Camps2.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\Camps2.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Camps2.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\Camps2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:16:11.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateEvent.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\CreateEvent.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Calendar\\CreateEvent.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Calendar\\CreateEvent.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Calendar\\CreateEvent.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T14:30:40.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\AdminDashboard.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\AdminDashboard.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\AdminDashboard.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAEwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:37:12.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAAACsBAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T04:56:46.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwE8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:27:22.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\appsettings.json",
+              "RelativeDocumentMoniker": "FootBallOne\\appsettings.json",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\appsettings.json",
+              "RelativeToolTip": "FootBallOne\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T15:56:25.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:52:35.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_UserLoyout.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\_UserLoyout.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Shared\\_UserLoyout.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\_UserLoyout.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Shared\\_UserLoyout.cshtml",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:52:37.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T04:13:19.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAAAMYBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T03:03:53.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CCController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CCController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\CCController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CCController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\CCController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T07:12:00.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Admin_navbar.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\Admin_navbar.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Shared\\Admin_navbar.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Shared\\Admin_navbar.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Shared\\Admin_navbar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T15:03:28.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RequestRegistration.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\RequestRegistration.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\RequestRegistration.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\RequestRegistration.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\RequestRegistration.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T14:44:19.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerRegistration\\Register.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\PlayerRegistration\\Register.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerRegistration\\Register.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\PlayerRegistration\\Register.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T14:48:46.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PlayerRegistrationController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\PlayerRegistrationController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\PlayerRegistrationController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\PlayerRegistrationController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\PlayerRegistrationController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAIwEUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:46:15.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ReviewRequests.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\ReviewRequests.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\ReviewRequests.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\ReviewRequests.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\ReviewRequests.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:00:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RGController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\RGController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\RGController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\RGController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\RGController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:49:38.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegistrationManagementsController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\RegistrationManagementsController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\RegistrationManagementsController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\RegistrationManagementsController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\RegistrationManagementsController.cs",
+              "ViewState": "AgIAAJcCAAAAAAAAAAAIwKECAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:52:18.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:09:49.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Step2.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Step2.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Step2.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Step2.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Step2.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAYwEkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T08:41:19.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CoachController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CoachController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\CoachController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CoachController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\CoachController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:31:40.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Create.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Create.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Create.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Create.cshtml",
+              "ViewState": "AgIAABkBAAAAAAAAAAAAACQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-28T03:36:30.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RG\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RG\\Edit.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RG\\Edit.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RG\\Edit.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T04:23:55.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Details.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Details.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Details.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Details.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAG0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T04:23:15.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAnwGkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-07-23T05:03:05.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SecurityController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\SecurityController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\SecurityController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\SecurityController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\SecurityController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T15:00:36.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Index.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Index.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Index.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Index.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAtwK4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T05:41:53.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Edit.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Edit.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Edit.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAUwKoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-28T03:53:49.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserDashboard.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\UserDashboard\\UserDashboard.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\UserDashboard\\UserDashboard.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\UserDashboard\\UserDashboard.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\UserDashboard\\UserDashboard.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T04:22:44.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Step1.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Step1.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Step1.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Step1.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Step1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T08:40:51.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Delete.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Delete.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Delete.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAUwF4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T11:56:37.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Success.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Success.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Success.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T08:42:33.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Step3.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Step3.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Step3.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Step3.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Step3.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T08:41:48.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Academy\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Academy\\Dashboard.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Academy\\Dashboard.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Academy\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T06:47:13.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\ViewModel\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\ViewModel\\DashboardViewModel.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\ViewModel\\DashboardViewModel.cs",
+              "RelativeToolTip": "FootBallOne\\ViewModel\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T04:08:19.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Admin\\AdminDashboard.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Admin\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T05:47:17.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "RequestSubmitted.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\RequestSubmitted.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\RequestSubmitted.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\RequestSubmitted.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\RequestSubmitted.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T05:32:31.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Today.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\Today.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\CoachDashboard\\Today.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\Today.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\CoachDashboard\\Today.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T18:36:21.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CoachDashboardController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CoachDashboardController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\CoachDashboardController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\CoachDashboardController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\CoachDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T18:34:42.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CoachAttendance.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\CoachAttendance.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\CoachAttendance.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\CoachAttendance.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\CoachAttendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T18:30:04.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Coach.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Coach.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\Coach.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Coach.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\Coach.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:49:37.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PlayerRequestViewModel.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\ViewModel\\PlayerRequestViewModel.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\ViewModel\\PlayerRequestViewModel.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\ViewModel\\PlayerRequestViewModel.cs",
+              "RelativeToolTip": "FootBallOne\\ViewModel\\PlayerRequestViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T05:07:23.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "PlayerAttendance.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\PlayerAttendance.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\PlayerAttendance.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\PlayerAttendance.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\PlayerAttendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T04:58:13.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Create.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Coach\\Create.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Create.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Coach\\Create.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:00:52.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "RejectedRequests.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\RejectedRequests.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\RejectedRequests.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\RejectedRequests.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\RejectedRequests.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowB4AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T04:56:04.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AttendanceSummary.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerAttendance\\AttendanceSummary.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\PlayerAttendance\\AttendanceSummary.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerAttendance\\AttendanceSummary.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\PlayerAttendance\\AttendanceSummary.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T04:04:14.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "MarkAttendance.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerAttendance\\MarkAttendance.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\PlayerAttendance\\MarkAttendance.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerAttendance\\MarkAttendance.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\PlayerAttendance\\MarkAttendance.cshtml",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAYwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T05:07:59.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ViewAttendance.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerAttendance\\ViewAttendance.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\PlayerAttendance\\ViewAttendance.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\PlayerAttendance\\ViewAttendance.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\PlayerAttendance\\ViewAttendance.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T06:12:23.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "UserDashboardController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\UserDashboardController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\UserDashboardController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\UserDashboardController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\UserDashboardController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:15:01.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\UserDashboard\\Login.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\UserDashboard\\Login.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\UserDashboard\\Login.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\UserDashboard\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T04:08:49.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "AttendanceSummaryViewModel.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\AttendanceSummaryViewModel.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\AttendanceSummaryViewModel.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\AttendanceSummaryViewModel.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\AttendanceSummaryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T04:01:14.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "PlayerAttendanceController.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\PlayerAttendanceController.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Controllers\\PlayerAttendanceController.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Controllers\\PlayerAttendanceController.cs",
+              "RelativeToolTip": "FootBallOne\\Controllers\\PlayerAttendanceController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAYwHMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T04:59:31.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Details.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Coach\\Details.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Details.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Coach\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:01:04.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Coach\\Edit.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Edit.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Coach\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:01:18.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Index.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Coach\\Index.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Coach\\Index.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Coach\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:01:28.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\RegistrationManagements\\Dashboard.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\RegistrationManagements\\Dashboard.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\RegistrationManagements\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:02:34.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "MarkAttendance.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\MarkAttendance.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\CoachDashboard\\MarkAttendance.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\MarkAttendance.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\CoachDashboard\\MarkAttendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T18:35:39.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Admin\\Create.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T12:27:39.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Academy\\Login.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\Academy\\Login.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\Academy\\Login.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\Academy\\Login.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T04:05:15.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Academy.cs",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Academy.cs",
+              "RelativeDocumentMoniker": "FootBallOne\\Models\\Academy.cs",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Models\\Academy.cs",
+              "RelativeToolTip": "FootBallOne\\Models\\Academy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T06:46:52.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "FootBallOne",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\FootBallOne.csproj",
+              "RelativeDocumentMoniker": "FootBallOne\\FootBallOne.csproj",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\FootBallOne.csproj",
+              "RelativeToolTip": "FootBallOne\\FootBallOne.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T06:02:05.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Renew.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\Renew.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\CoachDashboard\\Renew.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\Renew.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\CoachDashboard\\Renew.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T18:38:39.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Stopped.cshtml",
+              "DocumentMoniker": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\Stopped.cshtml",
+              "RelativeDocumentMoniker": "FootBallOne\\Views\\CoachDashboard\\Stopped.cshtml",
+              "ToolTip": "D:\\Football\\FootBallOne\\FootBallOne\\Views\\CoachDashboard\\Stopped.cshtml",
+              "RelativeToolTip": "FootBallOne\\Views\\CoachDashboard\\Stopped.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T18:38:08.695Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
